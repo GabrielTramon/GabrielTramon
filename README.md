@@ -40,10 +40,6 @@ const gabriel = {
 };
 ```
 
-### 🧭 Trajetória
-
-`🌱 Estagiário` **jan/25** ➜ `🚀 Dev Full Stack Jr` **jul/25** ➜ `⭐ Analista de Desenvolvimento` **jul/26 – hoje**
-
 ---
 
 ## 📈 Números em produção
@@ -69,8 +65,6 @@ const gabriel = {
 | 🗂️ **Sistema de Patrimônio** | Ativos organizados por responsável e setor, com histórico completo e filtros rápidos | Controle centralizado do patrimônio |
 | 🌐 **Site Institucional** | Páginas de produtos 100% dinâmicas criadas pelo painel, captura de leads, integrado ao marketplace e ao CRM | Mais candidaturas recebidas direto pelo site |
 
-<sub>Desenvolvidos em equipe. No CRM, fui responsável por todo o frontend da dashboard, parte do app, regras de negócio no backend e implantação.</sub>
-
 ---
 
 ## 🚀 Projetos em destaque
@@ -87,7 +81,7 @@ Meu próprio produto SaaS: presentes digitais personalizados com fotos, música,
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white)
 
-🔗 [**Ver projeto**](LINK_WEBCUPID)
+🔗 [**Ver projeto**](https://www.webcupid.com.br/)
 
 </td>
 <td width="50%" valign="top">
@@ -98,8 +92,6 @@ Projeto acadêmico que evoluiu para um sistema multi-tenant, com a Santerra como
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-🔗 [**Ver projeto**](LINK_GESTAO)
 
 </td>
 </tr>
@@ -113,7 +105,7 @@ Plataforma de organização financeira que, a partir da idade e das metas do usu
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-🔗 [**Ver projeto**](LINK_DINDIN)
+🔗 [**Ver projeto**](https://dindin.gabrieltramontin.com.br/)
 
 </td>
 <td width="50%" valign="top">
@@ -125,8 +117,6 @@ Freelance remoto para cliente na Irlanda: landing page institucional desenvolvid
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-🔗 [**Ver projeto**](LINK_GRANDEXPRESS)
 
 </td>
 </tr>
@@ -173,10 +163,15 @@ Freelance remoto para cliente na Irlanda: landing page institucional desenvolvid
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GabrielTramon&theme=tokyonight&show_icons=true&hide_border=true&locale=pt-br" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielTramon&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=GabrielTramon&theme=tokyonight&show_icons=true&hide_border=true&locale=pt-br" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GabrielTramon&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" />
 <br/>
 <img height="165" src="https://streak-stats.demolab.com/?user=GabrielTramon&theme=tokyonight&hide_border=true&locale=pt_BR" />
+
+<br/><br/>
+
+<!-- ===== GRÁFICO DE ATIVIDADE ===== -->
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GabrielTramon&theme=tokyo-night&area=true&hide_border=true&radius=8&days=31&custom_title=Atividade%20nos%20%C3%BAltimos%2031%20dias" />
 
 </div>
 
